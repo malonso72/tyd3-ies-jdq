@@ -308,7 +308,8 @@ function actualiza(remontar){
     const Lm=2*v.r/1000;num='<div><span class="b">L</span> = 2 · '+v.r+' = <span class="b">'+(2*v.r)+' mm</span> = '+fmt(Lm,3)+' m</div><div><span class="b">v̄</span> = 2 · '+fmt(Lm,3)+' · '+v.n+' / 60 = <span class="b">'+fmt(2*Lm*v.n/60,2)+' m/s</span></div>';}
   ec.innerHTML='<div class="ley">'+ley+'</div>'+(oc?'':'<hr>'+num);
   document.getElementById('nota').innerHTML=oc?'Calcula el valor que falta con la fórmula del mecanismo.':m.nota;
-  const rps=v.n/60;S.f=Math.min(1,1/rps);
+  // cámara lenta fija por mecanismo para que se note el cambio de velocidad; solo se reduce más si pasara de 2,5 vueltas por segundo
+  const rps=v.n/60;S.f=Math.min({pin:1,hus:1,sin:0.5,bie:0.25}[S.m],2.5/rps);
   document.getElementById('lenta').textContent=oc?'⏸ Animación detenida':(S.fin?'Fin del recorrido: pulsa «↺ Al inicio»':(S.f<1?'Animación a cámara lenta (×1/'+fmt(1/S.f,0)+')':'Animación a velocidad real'));
   document.getElementById('b-pausa').textContent=S.pausa?'▶ Seguir':'⏸ Pausa';
   if(remontar!==false)monta();else pon();

@@ -265,7 +265,8 @@ function actualiza(nuevos){
     nota.innerHTML='<strong>Sentido de giro de la salida: '+(S.et%2===0?'el mismo que la entrada':'contrario a la entrada')+'</strong> (cada pareja de engranajes invierte el sentido; hay '+S.et+'). '+
       (i<1?'El par se multiplica por '+fmt(1/i,2)+'.':(i>1?'El par se divide entre '+fmt(i,2)+'.':''));
   }
-  const vmax=Math.max(...n)/60;S.f=Math.min(1,1/vmax);
+  // cámara lenta fija (×1/20) para que se note el cambio de velocidad; solo se reduce más si el eje más rápido pasara de 2,5 vueltas por segundo
+  const vmax=Math.max(...n)/60;S.f=Math.min(1/20,2.5/vmax);
   document.getElementById('lenta').textContent=enReto?'⏸ Animación detenida':(S.f<1?'Animación a cámara lenta (×1/'+fmt(1/S.f,0)+')':'Animación a velocidad real');
   document.getElementById('b-pausa').textContent=S.pausa?'▶ Seguir':'⏸ Pausa';
   monta();
