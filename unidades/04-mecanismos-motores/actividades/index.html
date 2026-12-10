@@ -6,7 +6,7 @@
 <meta name="theme-color" content="#8C2A3D">
 <link rel="icon" type="image/svg+xml" href="../../../favicon.svg">
 <title>Cuadernillo · U04 Mecanismos · TyD 3º ESO</title>
-<meta name="description" content="Cuadernillo de 64 ejercicios resueltos sobre mecanismos: máquinas simples, transmisión y transformación del movimiento, mecanismos alternativos.">
+<meta name="description" content="Cuadernillo de 70 ejercicios resueltos sobre mecanismos: máquinas simples, transmisión y transformación del movimiento, mecanismos alternativos.">
 <link rel="canonical" href="https://tyd3-ies-jdq.malonso72.workers.dev/unidades/04-mecanismos-motores/actividades/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -55,10 +55,10 @@ aside::-webkit-scrollbar-thumb{background:rgba(255,255,255,0.15);border-radius:3
 .brand span{font-size:13px;font-weight:600;color:var(--teja-soft);letter-spacing:0.05em;text-transform:uppercase}
 .sub{font-size:11.5px;color:#FBEEEF;opacity:0.6;margin-bottom:22px;letter-spacing:0.04em}
 .parte-titulo{font-size:10.5px;font-weight:700;text-transform:uppercase;letter-spacing:0.1em;color:var(--teja-soft);margin:18px 0 6px;padding-left:4px}
-nav{display:flex;flex-direction:column;gap:1px}
-nav a{display:flex;align-items:center;gap:10px;padding:7px 10px;color:#FBEEEF;text-decoration:none;border-radius:6px;font-size:12.5px;font-weight:500;transition:all 0.15s;opacity:0.85}
-nav a:hover{background:rgba(232,122,78,0.18);opacity:1;transform:translateX(2px)}
-nav a .num{font-family:'JetBrains Mono',monospace;font-size:10.5px;color:var(--teja-soft);font-weight:600;min-width:22px}
+aside nav{display:flex;flex-direction:column;gap:1px}
+aside nav a{display:flex;align-items:center;gap:10px;padding:7px 10px;color:#FBEEEF;text-decoration:none;border-radius:6px;font-size:12.5px;font-weight:500;transition:all 0.15s;opacity:0.85}
+aside nav a:hover{background:rgba(232,122,78,0.18);opacity:1;transform:translateX(2px)}
+aside nav a .num{font-family:'JetBrains Mono',monospace;font-size:10.5px;color:var(--teja-soft);font-weight:600;min-width:22px}
 .progress{margin-top:24px;padding:14px;background:rgba(232,122,78,0.12);border:1px solid rgba(232,122,78,0.3);border-radius:8px}
 .progress .label{font-size:10px;font-weight:700;text-transform:uppercase;letter-spacing:0.08em;color:var(--teja-soft);margin-bottom:6px}
 .progress .count{font-family:'JetBrains Mono',monospace;font-size:26px;font-weight:700;color:#FFB347}
@@ -186,7 +186,7 @@ section.bloque{margin-bottom:56px;scroll-margin-top:20px}
 </nav>
 <div class="progress">
 <div class="label">Tu progreso</div>
-<div><span class="count" id="count">0</span><span class="total">/64</span></div>
+<div><span class="count" id="count">0</span><span class="total">/70</span></div>
 <div class="bar"><div class="bar-fill" id="bar-fill"></div></div>
 </div>
 <div class="credit">
@@ -203,7 +203,7 @@ Prof. Manuel Alonso Herrera<br>
 <p class="lead">Dieciséis bloques de ejercicios sobre máquinas simples, transmisión y transformación del movimiento circular, y sistemas alternativos. Cada bloque incluye una breve teoría con las fórmulas a usar y cuatro ejercicios con autocorrector y solución paso a paso.</p>
 <div class="meta">
 <span>📐 <strong>4 partes · 16 bloques</strong></span>
-<span>✏️ <strong>64 ejercicios</strong></span>
+<span>✏️ <strong>70 ejercicios</strong></span>
 <span>🎯 Nivel 3º ESO</span>
 </div>
 </header>
@@ -614,7 +614,7 @@ const banco = {
   descripcion:"Dos ruedas lisas en contacto directo que transmiten el movimiento por rozamiento entre sus superficies. La rueda motriz arrastra a la conducida sin que los dos ejes estén unidos. Se usa en situaciones donde no puede haber resbalamiento (tocadiscos, motores eléctricos pequeños).",
   formulas:[
     "Ecuación de movimiento: $n_1 \\cdot d_1 = n_2 \\cdot d_2$",
-    "Relación de transmisión: $i = \\dfrac{n_1}{n_2} = \\dfrac{d_2}{d_1}$",
+    "Relación de transmisión: $i = \\dfrac{n_\\text{salida}}{n_\\text{entrada}} = \\dfrac{n_2}{n_1} = \\dfrac{d_1}{d_2}$",
     "Distancia entre ejes (exteriores): $c = \\dfrac{d_1 + d_2}{2}$",
     "Velocidad tangencial: $v = \\dfrac{\\pi \\cdot d \\cdot n}{60000}\\ \\text{m/s}$ (con $d$ en mm y $n$ en r.p.m.)"
   ],
@@ -625,15 +625,15 @@ const banco = {
       enunciado:"Dos ruedas de fricción exteriores tienen diámetros de $d_1 = 80\\ \\text{mm}$ y $d_2 = 200\\ \\text{mm}$. La rueda motriz gira a 1500 r.p.m. Calcula la velocidad de la conducida, la relación de transmisión y la distancia entre sus ejes.",
       preguntas:[
         {label:"n₂ (r.p.m.)",resp:600,tol:0.02},
-        {label:"i",resp:2.5,tol:0.02},
+        {label:"i",resp:0.4,tol:0.02},
         {label:"c (mm)",resp:140,tol:0.02}
       ],
       solucion:[
         "Velocidad conducida: $n_2 = \\dfrac{n_1 \\cdot d_1}{d_2} = \\dfrac{1500 \\cdot 80}{200} = 600\\ \\text{r.p.m.}$",
-        "Relación de transmisión: $i = \\dfrac{d_2}{d_1} = \\dfrac{200}{80} = 2{,}5$",
+        "Relación de transmisión: $i = \\dfrac{n_\\text{salida}}{n_\\text{entrada}} = \\dfrac{600}{1500} = 0{,}4$",
         "Distancia entre ejes: $c = \\dfrac{d_1 + d_2}{2} = \\dfrac{80 + 200}{2} = 140\\ \\text{mm}$"
       ],
-      resultado:"$n_2 = 600$ r.p.m., $i = 2{,}5$ (<strong>reductor</strong>), $c = 140$ mm."
+      resultado:"$n_2 = 600$ r.p.m., $i = 0{,}4$ (<strong>reductor</strong>), $c = 140$ mm."
     },
     {
       id:"6.2",
@@ -651,15 +651,15 @@ const banco = {
     },
     {
       id:"6.3",
-      enunciado:"Dos ruedas de fricción interiores (una dentro de la otra) tienen una relación de transmisión $i = 4$. El diámetro de la rueda pequeña (motriz) es 25 mm y gira a 2000 r.p.m. Calcula el diámetro de la grande, su velocidad de giro y la distancia entre sus ejes. (Recuerda que para interiores $c = (d_1 - d_2)/2$, con la mayor primero.)",
+      enunciado:"Dos ruedas de fricción interiores (una dentro de la otra) tienen una relación de transmisión $i = 0{,}25$. El diámetro de la rueda pequeña (motriz) es 25 mm y gira a 2000 r.p.m. Calcula el diámetro de la grande, su velocidad de giro y la distancia entre sus ejes. (Recuerda que para interiores $c = (d_1 - d_2)/2$, con la mayor primero.)",
       preguntas:[
         {label:"d₂ (mm)",resp:100,tol:0.02},
         {label:"n₂ (r.p.m.)",resp:500,tol:0.02},
         {label:"c (mm)",resp:37.5,tol:0.02}
       ],
       solucion:[
-        "De la relación $i = d_2/d_1$: $d_2 = i \\cdot d_1 = 4 \\cdot 25 = 100\\ \\text{mm}$",
-        "Velocidad conducida: $n_2 = \\dfrac{n_1}{i} = \\dfrac{2000}{4} = 500\\ \\text{r.p.m.}$",
+        "De la relación $i = d_1/d_2$: $d_2 = \\dfrac{d_1}{i} = \\dfrac{25}{0{,}25} = 100\\ \\text{mm}$",
+        "Velocidad conducida: $n_\\text{salida} = i \\cdot n_\\text{entrada} = 0{,}25 \\cdot 2000 = 500\\ \\text{r.p.m.}$",
         "Distancia entre ejes (interiores): $c = \\dfrac{d_2 - d_1}{2} = \\dfrac{100 - 25}{2} = 37{,}5\\ \\text{mm}$"
       ],
       resultado:"$d_2 = 100$ mm, $n_2 = 500$ r.p.m., $c = 37{,}5$ mm."
@@ -685,23 +685,23 @@ const banco = {
   descripcion:"Dos poleas conectadas por una correa transmiten el movimiento a distancia, sin necesidad de contacto directo entre ruedas. Se usa mucho en lavadoras, motores de coches y máquinas de taller. Si la correa es cruzada, el sentido de giro se invierte.",
   formulas:[
     "Ecuación de movimiento: $n_1 \\cdot d_1 = n_2 \\cdot d_2$",
-    "Relación de transmisión: $i = \\dfrac{n_1}{n_2} = \\dfrac{d_2}{d_1}$",
+    "Relación de transmisión: $i = \\dfrac{n_\\text{salida}}{n_\\text{entrada}} = \\dfrac{n_2}{n_1} = \\dfrac{d_1}{d_2}$",
     "Velocidad tangencial (de la correa): $v = \\dfrac{\\pi \\cdot d \\cdot n}{60000}\\ \\text{m/s}$"
   ],
   placeholder:"Esquema de un sistema de poleas con correa",
   ejercicios:[
     {
       id:"7.1",
-      enunciado:"Un motor gira a 1500 r.p.m. con una polea acoplada de 30 mm de diámetro. Por una correa mueve otra polea de 90 mm. Calcula la velocidad de la polea conducida y la relación de transmisión. ¿Es amplificador o reductor?",
+      enunciado:"Un motor gira a 1500 r.p.m. con una polea acoplada de 30 mm de diámetro. Por una correa mueve otra polea de 90 mm. Calcula la velocidad de la polea conducida y la relación de transmisión. ¿Es multiplicador o reductor?",
       preguntas:[
         {label:"n₂ (r.p.m.)",resp:500,tol:0.02},
-        {label:"i",resp:3,tol:0.02}
+        {label:"i",resp:0.333,tol:0.02}
       ],
       solucion:[
         "$n_2 = \\dfrac{n_1 \\cdot d_1}{d_2} = \\dfrac{1500 \\cdot 30}{90} = 500\\ \\text{r.p.m.}$",
-        "$i = \\dfrac{d_2}{d_1} = \\dfrac{90}{30} = 3$"
+        "$i = \\dfrac{n_\\text{salida}}{n_\\text{entrada}} = \\dfrac{500}{1500} \\approx 0{,}333$"
       ],
-      resultado:"$n_2 = 500$ r.p.m. e $i = 3$. Como $i > 1$, el sistema es <strong>reductor</strong> de velocidad."
+      resultado:"$n_2 = 500$ r.p.m. e $i \\approx 0{,}333$. Como $i < 1$, el sistema es <strong>reductor</strong> de velocidad."
     },
     {
       id:"7.2",
@@ -714,7 +714,7 @@ const banco = {
         "$d_2 = \\dfrac{n_1 \\cdot d_1}{n_2} = \\dfrac{600 \\cdot 200}{2400} = 50\\ \\text{mm}$",
         "Velocidad de la correa: $v = \\dfrac{\\pi \\cdot d_1 \\cdot n_1}{60000} = \\dfrac{3{,}14 \\cdot 200 \\cdot 600}{60000} \\approx 6{,}28\\ \\text{m/s}$"
       ],
-      resultado:"$d_2 = 50$ mm, $v ≈ 6{,}28$ m/s. Al ser la conducida más pequeña, es un <strong>amplificador</strong>."
+      resultado:"$d_2 = 50$ mm, $v ≈ 6{,}28$ m/s. Al ser la conducida más pequeña, es un <strong>multiplicador</strong> ($i = 2400/600 = 4$)."
     },
     {
       id:"7.3",
@@ -752,7 +752,7 @@ const banco = {
   descripcion:"Los engranajes son ruedas dentadas que encajan entre sí. Transmiten el movimiento sin deslizamiento y son mucho más precisos que las ruedas de fricción. Para que dos engranajes puedan acoplarse deben tener el mismo módulo ($m$), que es la relación entre el diámetro primitivo y el número de dientes.",
   formulas:[
     "Ecuación de movimiento: $n_1 \\cdot z_1 = n_2 \\cdot z_2$",
-    "Relación de transmisión: $i = \\dfrac{n_1}{n_2} = \\dfrac{z_2}{z_1}$",
+    "Relación de transmisión: $i = \\dfrac{n_\\text{salida}}{n_\\text{entrada}} = \\dfrac{n_2}{n_1} = \\dfrac{z_1}{z_2}$",
     "Módulo: $m = \\dfrac{d_p}{z}$  (en mm)",
     "Paso: $p = \\pi \\cdot m$",
     "Distancia entre ejes: $c = \\dfrac{d_{p1} + d_{p2}}{2}$"
@@ -764,13 +764,13 @@ const banco = {
       enunciado:"Un engranaje motriz tiene $z_1 = 30$ dientes y gira a 1200 r.p.m. Engrana con otro de $z_2 = 75$ dientes. Calcula la velocidad del conducido y la relación de transmisión.",
       preguntas:[
         {label:"n₂ (r.p.m.)",resp:480,tol:0.02},
-        {label:"i",resp:2.5,tol:0.02}
+        {label:"i",resp:0.4,tol:0.02}
       ],
       solucion:[
         "$n_2 = \\dfrac{n_1 \\cdot z_1}{z_2} = \\dfrac{1200 \\cdot 30}{75} = 480\\ \\text{r.p.m.}$",
-        "$i = \\dfrac{z_2}{z_1} = \\dfrac{75}{30} = 2{,}5$"
+        "$i = \\dfrac{n_\\text{salida}}{n_\\text{entrada}} = \\dfrac{480}{1200} = 0{,}4$"
       ],
-      resultado:"$n_2 = 480$ r.p.m. y $i = 2{,}5$ (<strong>reductor</strong>)."
+      resultado:"$n_2 = 480$ r.p.m. y $i = 0{,}4$ (<strong>reductor</strong>)."
     },
     {
       id:"8.2",
@@ -812,13 +812,92 @@ const banco = {
         {label:"d_p2 (mm)",resp:360,tol:0.02}
       ],
       solucion:[
-        "Relación de transmisión: $i = \\dfrac{n_1}{n_2} = \\dfrac{900}{300} = 3$, luego $z_2 = 3 z_1$",
+        "Relación de transmisión: $i = \\dfrac{n_\\text{salida}}{n_\\text{entrada}} = \\dfrac{300}{900} = \\dfrac{1}{3} = \\dfrac{z_1}{z_2}$, luego $z_2 = 3 z_1$",
         "Distancia entre ejes: $c = \\dfrac{d_{p1} + d_{p2}}{2} = \\dfrac{m \\cdot (z_1 + z_2)}{2}$",
         "Despejamos: $z_1 + z_2 = \\dfrac{2c}{m} = \\dfrac{2 \\cdot 240}{3} = 160$",
         "Con $z_2 = 3 z_1$: $4 z_1 = 160 \\Rightarrow z_1 = 40$ dientes; $z_2 = 120$ dientes",
         "Diámetros primitivos: $d_{p1} = m \\cdot z_1 = 3 \\cdot 40 = 120\\ \\text{mm}$; $d_{p2} = m \\cdot z_2 = 3 \\cdot 120 = 360\\ \\text{mm}$"
       ],
       resultado:"$z_1 = 40$ dientes, $z_2 = 120$ dientes, $d_{p1} = 120$ mm, $d_{p2} = 360$ mm."
+    },
+    {
+      id:"8.5",
+      enunciado:"Un engranaje motriz de $z_1 = 20$ dientes gira a 900 r.p.m. y engrana con otro de $z_2 = 60$ dientes. Calcula la velocidad del engranaje conducido y la relación de transmisión. ¿Es multiplicador o reductor?",
+      preguntas:[
+        {label:"n₂ (r.p.m.)",resp:300,tol:0.02},
+        {label:"i",resp:0.333,tol:0.02}
+      ],
+      solucion:[
+        "$n_2 = \\dfrac{n_1 \\cdot z_1}{z_2} = \\dfrac{900 \\cdot 20}{60} = 300\\ \\text{r.p.m.}$",
+        "$i = \\dfrac{n_\\text{salida}}{n_\\text{entrada}} = \\dfrac{300}{900} \\approx 0{,}333$"
+      ],
+      resultado:"$n_2 = 300$ r.p.m. e $i \\approx 0{,}333$. Como $i < 1$, es <strong>reductor</strong>: el conducido gira 3 veces más despacio que el motriz."
+    },
+    {
+      id:"8.6",
+      enunciado:"Un motor gira a 1500 r.p.m. y lleva acoplado un piñón de $z_1 = 12$ dientes. Queremos que el eje conducido gire a 500 r.p.m. ¿Cuántos dientes debe tener el engranaje conducido?",
+      preguntas:[
+        {label:"z₂",resp:36,tol:0.02}
+      ],
+      solucion:[
+        "Ecuación de movimiento: $n_1 \\cdot z_1 = n_2 \\cdot z_2$",
+        "$z_2 = \\dfrac{n_1 \\cdot z_1}{n_2} = \\dfrac{1500 \\cdot 12}{500} = 36$ dientes"
+      ],
+      resultado:"El engranaje conducido debe tener <strong>$z_2 = 36$ dientes</strong>."
+    },
+    {
+      id:"8.7",
+      enunciado:"En un par de engranajes, el conducido tiene $z_2 = 10$ dientes y gira a 2000 r.p.m. El motriz tiene $z_1 = 40$ dientes. ¿A qué velocidad gira el motriz? Calcula la relación de transmisión.",
+      preguntas:[
+        {label:"n₁ (r.p.m.)",resp:500,tol:0.02},
+        {label:"i",resp:4,tol:0.02}
+      ],
+      solucion:[
+        "$n_1 = \\dfrac{n_2 \\cdot z_2}{z_1} = \\dfrac{2000 \\cdot 10}{40} = 500\\ \\text{r.p.m.}$",
+        "$i = \\dfrac{n_\\text{salida}}{n_\\text{entrada}} = \\dfrac{2000}{500} = 4$"
+      ],
+      resultado:"$n_1 = 500$ r.p.m. e $i = 4$. Como $i > 1$, es <strong>multiplicador</strong>."
+    },
+    {
+      id:"8.8",
+      enunciado:"Un engranaje motriz de $z_1 = 15$ dientes engrana con otro de $z_2 = 45$ dientes. ¿Cuántas vueltas da el conducido mientras el motriz da 9 vueltas? ¿En qué sentido gira respecto al motriz?",
+      preguntas:[
+        {label:"Vueltas del conducido",resp:3,tol:0.02}
+      ],
+      solucion:[
+        "Por el punto de contacto pasan los mismos dientes en las dos ruedas: $9 \\cdot 15 = 135$ dientes",
+        "Vueltas del conducido: $\\dfrac{135}{45} = 3$ vueltas",
+        "Dos engranajes exteriores en contacto giran en sentido contrario."
+      ],
+      resultado:"El conducido da <strong>3 vueltas</strong>, en <strong>sentido contrario</strong> al motriz."
+    },
+    {
+      id:"8.9",
+      enunciado:"Un par de engranajes tiene una relación de transmisión $i = 0{,}25$. El motriz tiene $z_1 = 15$ dientes y gira a 800 r.p.m. Calcula el número de dientes del conducido y su velocidad de giro.",
+      preguntas:[
+        {label:"z₂",resp:60,tol:0.02},
+        {label:"n₂ (r.p.m.)",resp:200,tol:0.02}
+      ],
+      solucion:[
+        "$i = \\dfrac{z_1}{z_2} \\Rightarrow z_2 = \\dfrac{z_1}{i} = \\dfrac{15}{0{,}25} = 60$ dientes",
+        "$i = \\dfrac{n_\\text{salida}}{n_\\text{entrada}} \\Rightarrow n_\\text{salida} = i \\cdot n_\\text{entrada} = 0{,}25 \\cdot 800 = 200\\ \\text{r.p.m.}$"
+      ],
+      resultado:"$z_2 = 60$ dientes y $n_2 = 200$ r.p.m."
+    },
+    {
+      id:"8.10",
+      enunciado:"Tres engranajes están montados en línea: el primero, de $z_1 = 20$ dientes, gira a 600 r.p.m. y engrana con uno intermedio de 35 dientes, que a su vez engrana con el último, de $z_3 = 40$ dientes. Calcula la velocidad del intermedio y la del último. ¿En qué sentido gira el último respecto al primero?",
+      preguntas:[
+        {label:"n_int (r.p.m.)",resp:342.86,tol:0.02},
+        {label:"n₃ (r.p.m.)",resp:300,tol:0.02}
+      ],
+      solucion:[
+        "Primero → intermedio: $n_\\text{int} = \\dfrac{600 \\cdot 20}{35} \\approx 342{,}9\\ \\text{r.p.m.}$",
+        "Intermedio → último: $n_3 = \\dfrac{n_\\text{int} \\cdot 35}{40} = \\dfrac{342{,}9 \\cdot 35}{40} = 300\\ \\text{r.p.m.}$",
+        "El intermedio no cambia la velocidad final: $n_3 = \\dfrac{n_1 \\cdot z_1}{z_3} = \\dfrac{600 \\cdot 20}{40} = 300\\ \\text{r.p.m.}$",
+        "Cada contacto invierte el sentido: el intermedio gira al contrario que el primero, y el último, igual que el primero."
+      ],
+      resultado:"$n_3 = 300$ r.p.m., en el <strong>mismo sentido</strong> que el primero. La rueda intermedia solo cambia el sentido de giro."
     }
   ]
 },
@@ -828,7 +907,7 @@ const banco = {
   descripcion:"Sistema muy similar a los engranajes, pero las dos ruedas dentadas no están en contacto directo: las une una cadena metálica. Se usa cuando los ejes están lejos (bicicletas, motocicletas, cajas de distribución de motores). A diferencia de las poleas con correa cruzada, ambas ruedas giran en el mismo sentido.",
   formulas:[
     "Ecuación de movimiento: $n_1 \\cdot z_1 = n_2 \\cdot z_2$",
-    "Relación de transmisión: $i = \\dfrac{n_1}{n_2} = \\dfrac{z_2}{z_1}$"
+    "Relación de transmisión: $i = \\dfrac{n_\\text{salida}}{n_\\text{entrada}} = \\dfrac{n_2}{n_1} = \\dfrac{z_1}{z_2}$"
   ],
   placeholder:"Esquema de plato y piñón unidos por cadena (estilo bicicleta)",
   ejercicios:[
@@ -837,13 +916,13 @@ const banco = {
       enunciado:"En una bicicleta, el plato tiene 52 dientes y el piñón trasero 13. Si el ciclista pedalea a 80 r.p.m., ¿a qué velocidad gira la rueda trasera? ¿Cuál es la relación de transmisión?",
       preguntas:[
         {label:"n₂ (r.p.m.)",resp:320,tol:0.02},
-        {label:"i",resp:0.25,tol:0.02}
+        {label:"i",resp:4,tol:0.02}
       ],
       solucion:[
         "$n_2 = \\dfrac{n_1 \\cdot z_1}{z_2} = \\dfrac{80 \\cdot 52}{13} = 320\\ \\text{r.p.m.}$",
-        "$i = \\dfrac{z_2}{z_1} = \\dfrac{13}{52} = 0{,}25$"
+        "$i = \\dfrac{n_\\text{salida}}{n_\\text{entrada}} = \\dfrac{320}{80} = 4$"
       ],
-      resultado:"$n_2 = 320$ r.p.m. e $i = 0{,}25$. Como $i < 1$ es un <strong>amplificador</strong>: la rueda gira 4 veces más rápido que los pedales."
+      resultado:"$n_2 = 320$ r.p.m. e $i = 4$. Como $i > 1$ es un <strong>multiplicador</strong>: la rueda gira 4 veces más rápido que los pedales."
     },
     {
       id:"9.2",
@@ -889,7 +968,7 @@ const banco = {
   parte:2,
   descripcion:"Un tren compuesto combina varios pares de engranajes o poleas, con ejes intermedios donde hay dos ruedas solidarias (giran juntas). Sirven para conseguir reducciones o amplificaciones muy grandes que un solo par no podría dar. Se usan en cajas de cambios, relojes mecánicos y cualquier maquinaria de precisión.",
   formulas:[
-    "Relación de transmisión total: $i_T = \\dfrac{n_1}{n_n} = \\dfrac{\\prod z_\\text{pares}}{\\prod z_\\text{impares}}$",
+    "Relación de transmisión total: $i_T = \\dfrac{n_\\text{salida}}{n_\\text{entrada}} = \\dfrac{\\prod z_\\text{conductoras}}{\\prod z_\\text{conducidas}}$",
     "Equivale al producto de las relaciones parciales: $i_T = i_1 \\cdot i_2 \\cdot \\ldots$",
     "Cuando dos ruedas están en el mismo eje, giran a la misma velocidad."
   ],
@@ -900,15 +979,15 @@ const banco = {
       enunciado:"Un tren de engranajes tiene $z_1 = 20$, $z_2 = 60$, $z_3 = 15$, $z_4 = 45$ (con 2 y 3 en el mismo eje). Si $n_1 = 1800$ r.p.m., calcula $n_4$ y la relación de transmisión total.",
       preguntas:[
         {label:"n₄ (r.p.m.)",resp:200,tol:0.02},
-        {label:"i_T",resp:9,tol:0.02}
+        {label:"i_T",resp:0.111,tol:0.02}
       ],
       solucion:[
         "Par 1-2: $n_2 = \\dfrac{n_1 \\cdot z_1}{z_2} = \\dfrac{1800 \\cdot 20}{60} = 600\\ \\text{r.p.m.}$",
         "Como 2 y 3 están en el mismo eje: $n_3 = n_2 = 600\\ \\text{r.p.m.}$",
         "Par 3-4: $n_4 = \\dfrac{n_3 \\cdot z_3}{z_4} = \\dfrac{600 \\cdot 15}{45} = 200\\ \\text{r.p.m.}$",
-        "Relación total: $i_T = \\dfrac{n_1}{n_4} = \\dfrac{1800}{200} = 9$"
+        "Relación total: $i_T = \\dfrac{n_\\text{salida}}{n_\\text{entrada}} = \\dfrac{n_4}{n_1} = \\dfrac{200}{1800} \\approx 0{,}111$"
       ],
-      resultado:"$n_4 = 200$ r.p.m., $i_T = 9$ (fuerte <strong>reductor</strong>)."
+      resultado:"$n_4 = 200$ r.p.m., $i_T \\approx 0{,}111$ (fuerte <strong>reductor</strong>)."
     },
     {
       id:"10.2",
@@ -923,33 +1002,33 @@ const banco = {
     },
     {
       id:"10.3",
-      enunciado:"En un tren mixto, un motor gira a 3000 r.p.m. y mueve una polea de 25 mm unida por correa a otra de 100 mm. En el mismo eje de esta última hay un engranaje de 40 dientes que engrana con otro de 80 dientes. ¿A qué velocidad gira el eje final? ¿Es amplificador o reductor?",
+      enunciado:"En un tren mixto, un motor gira a 3000 r.p.m. y mueve una polea de 25 mm unida por correa a otra de 100 mm. En el mismo eje de esta última hay un engranaje de 40 dientes que engrana con otro de 80 dientes. ¿A qué velocidad gira el eje final? ¿Es multiplicador o reductor?",
       preguntas:[
         {label:"n_final (r.p.m.)",resp:375,tol:0.02},
-        {label:"i_T",resp:8,tol:0.02}
+        {label:"i_T",resp:0.125,tol:0.02}
       ],
       solucion:[
         "Etapa 1 (poleas-correa): $n_2 = \\dfrac{3000 \\cdot 25}{100} = 750\\ \\text{r.p.m.}$",
         "El engranaje motriz va en el mismo eje que la polea conducida: $n_3 = n_2 = 750\\ \\text{r.p.m.}$",
         "Etapa 2 (engranajes): $n_4 = \\dfrac{750 \\cdot 40}{80} = 375\\ \\text{r.p.m.}$",
-        "Relación total: $i_T = \\dfrac{3000}{375} = 8$"
+        "Relación total: $i_T = \\dfrac{n_\\text{salida}}{n_\\text{entrada}} = \\dfrac{375}{3000} = 0{,}125$"
       ],
-      resultado:"$n_\\text{final} = 375$ r.p.m. e $i_T = 8$. Es un <strong>reductor</strong>."
+      resultado:"$n_\\text{final} = 375$ r.p.m. e $i_T = 0{,}125$. Es un <strong>reductor</strong>."
     },
     {
       id:"10.4",
       enunciado:"Queremos diseñar un reductor con dos etapas de engranajes que reduzca la velocidad desde 2000 r.p.m. hasta 50 r.p.m. La primera etapa tiene $z_1 = 10$ y $z_2 = 40$. Calcula la relación de transmisión total y las vueltas de $z_3$ y $z_4$ sabiendo que $z_3 = 8$ dientes.",
       preguntas:[
-        {label:"i_T",resp:40,tol:0.02},
+        {label:"i_T",resp:0.025,tol:0.02},
         {label:"z₄",resp:80,tol:0.02}
       ],
       solucion:[
-        "Relación total necesaria: $i_T = \\dfrac{2000}{50} = 40$",
-        "Etapa 1: $i_1 = \\dfrac{z_2}{z_1} = \\dfrac{40}{10} = 4$",
-        "Etapa 2 necesaria: $i_2 = \\dfrac{i_T}{i_1} = \\dfrac{40}{4} = 10$",
-        "Con $z_3 = 8$: $z_4 = i_2 \\cdot z_3 = 10 \\cdot 8 = 80$ dientes"
+        "Relación total necesaria: $i_T = \\dfrac{n_\\text{salida}}{n_\\text{entrada}} = \\dfrac{50}{2000} = 0{,}025$",
+        "Etapa 1: $i_1 = \\dfrac{z_1}{z_2} = \\dfrac{10}{40} = 0{,}25$",
+        "Etapa 2 necesaria: $i_2 = \\dfrac{i_T}{i_1} = \\dfrac{0{,}025}{0{,}25} = 0{,}1$",
+        "Con $z_3 = 8$: $i_2 = \\dfrac{z_3}{z_4} \\Rightarrow z_4 = \\dfrac{z_3}{i_2} = \\dfrac{8}{0{,}1} = 80$ dientes"
       ],
-      resultado:"$i_T = 40$ y $z_4 = 80$ dientes."
+      resultado:"$i_T = 0{,}025$ y $z_4 = 80$ dientes."
     }
   ]
 },
@@ -960,7 +1039,7 @@ const banco = {
   formulas:[
     "Ecuación de movimiento: $n_1 \\cdot z_1 = n_2 \\cdot z_2$",
     "Donde $z_1$ es el número de entradas (filetes) del tornillo",
-    "Relación de transmisión: $i = \\dfrac{n_1}{n_2} = \\dfrac{z_2}{z_1}$"
+    "Relación de transmisión: $i = \\dfrac{n_\\text{salida}}{n_\\text{entrada}} = \\dfrac{n_2}{n_1} = \\dfrac{z_1}{z_2}$"
   ],
   placeholder:"Esquema de tornillo sin fin con corona",
   ejercicios:[
@@ -969,13 +1048,13 @@ const banco = {
       enunciado:"Un tornillo sin fin de una sola entrada gira a 1800 r.p.m. y mueve una rueda dentada de 60 dientes. Calcula la velocidad de la rueda y la relación de transmisión.",
       preguntas:[
         {label:"n₂ (r.p.m.)",resp:30,tol:0.02},
-        {label:"i",resp:60,tol:0.02}
+        {label:"i",resp:0.0167,tol:0.02}
       ],
       solucion:[
         "$n_2 = \\dfrac{n_1 \\cdot z_1}{z_2} = \\dfrac{1800 \\cdot 1}{60} = 30\\ \\text{r.p.m.}$",
-        "$i = \\dfrac{z_2}{z_1} = \\dfrac{60}{1} = 60$"
+        "$i = \\dfrac{n_\\text{salida}}{n_\\text{entrada}} = \\dfrac{30}{1800} = \\dfrac{1}{60} \\approx 0{,}017$"
       ],
-      resultado:"$n_2 = 30$ r.p.m. e $i = 60$. Una reducción enorme con un solo par."
+      resultado:"$n_2 = 30$ r.p.m. e $i = 1/60 \\approx 0{,}017$. Una reducción enorme con un solo par."
     },
     {
       id:"11.2",
