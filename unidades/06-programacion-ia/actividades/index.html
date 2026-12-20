@@ -91,7 +91,7 @@ para cada n en [1,2,3]:
     <h2><span class="num">4</span>Diseña una app linterna</h2>
     <div class="enunciado">Tienes que diseñar una app linterna ON/OFF en App Inventor. Indica:<ol><li>Componentes que pondrás en la pantalla.</li><li>Bloques de eventos que necesitas.</li><li>Pseudocódigo del comportamiento.</li></ol></div>
     <button class="sol-btn">Ver solución</button>
-    <div class="sol-content"><p><strong>Componentes:</strong> 1 Button «ENCENDER/APAGAR», 1 Label «Linterna apagada», 1 Image (foco), 1 componente Camera o, mejor, extensión Flashlight.<br><strong>Variables:</strong> <code>encendida = falso</code>.<br><strong>Bloques:</strong><div class="bloque-aiv">cuando Boton1.Click
+    <div class="sol-content"><p><strong>Componentes:</strong> 1 Button «ENCENDER/APAGAR», 1 Label «Linterna apagada», 1 Image (foco), 1 componente Camera o, mejor, extensión Flashlight.<br><strong>Variables:</strong> <code>encendida = falso</code>.<br><strong>Bloques:</strong></p><div class="bloque-aiv">cuando Boton1.Click
   si encendida = falso:
     Flashlight1.encender
     poner encendida = verdadero
@@ -99,7 +99,7 @@ para cada n en [1,2,3]:
   si no:
     Flashlight1.apagar
     poner encendida = falso
-    poner Label1.Texto = "Linterna apagada"</div></p></div>
+    poner Label1.Texto = "Linterna apagada"</div></div>
   </section>
 
   <section class="seccion">
@@ -108,9 +108,9 @@ para cada n en [1,2,3]:
   poner EtiquetaResultado.Texto =
     CajaTextoA.Texto + CajaTextoB.Texto</div></div>
     <button class="sol-btn">Ver solución</button>
-    <div class="sol-content"><p>Problema: <code>CajaTexto.Texto</code> devuelve un <strong>texto (cadena)</strong>, no un número. Si pone 2 y 3, el "+" <em>concatena</em> textos: «2» + «3» = «23», no 5. <strong>Solución</strong>: convertir a número antes:<div class="bloque-aiv">poner EtiquetaResultado.Texto =
+    <div class="sol-content"><p>Problema: <code>CajaTexto.Texto</code> devuelve un <strong>texto (cadena)</strong>, no un número. Si pone 2 y 3, el "+" <em>concatena</em> textos: «2» + «3» = «23», no 5. <strong>Solución</strong>: convertir a número antes:</p><div class="bloque-aiv">poner EtiquetaResultado.Texto =
    (CajaTextoA.Texto como número)
- + (CajaTextoB.Texto como número)</div>Buen recordatorio: la programación distingue tipos. Texto y número se manejan distinto.</p></div>
+ + (CajaTextoB.Texto como número)</div>Buen recordatorio: la programación distingue tipos. Texto y número se manejan distinto.</div>
   </section>
 
   <section class="seccion">

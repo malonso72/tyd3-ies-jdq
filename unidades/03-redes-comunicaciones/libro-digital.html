@@ -44,7 +44,7 @@ table.tipo-tabla td strong{color:#2970B0}
 .ejemplo .et{display:inline-block;font-family:var(--cond);font-size:.74rem;letter-spacing:1.5px;color:#806008;background:#FBEBC2;padding:3px 9px;border-radius:10px;margin-bottom:6px}
 .ejemplo h5{font-family:var(--cond);color:var(--texto);margin:0 0 8px;font-size:1.05rem}
 .ip-demo{display:inline-block;font-family:var(--mono,'JetBrains Mono',monospace);background:#F4F6F9;padding:3px 9px;border-radius:4px;border:1px solid var(--borde);font-size:.92rem;color:var(--texto)}
-.huella-lista{list-style:none;padding:0;margin:14px 0}
+.huella-lista,.apartado .huella-lista{list-style:none;padding:0;margin:14px 0}
 .huella-lista li{padding:8px 14px;background:#F4F6F9;margin-bottom:6px;border-radius:6px;font-size:.94rem;line-height:1.5;display:flex;gap:10px;align-items:flex-start}
 .huella-lista li::before{content:"▸";color:var(--principal);font-weight:700;font-size:1rem;line-height:1.4}
 .glosario-tabla{width:100%;border-collapse:collapse;margin:14px 0;font-size:.92rem}
@@ -283,14 +283,14 @@ table.tipo-tabla td,table.tipo-tabla th{overflow-wrap:anywhere}
     <p>Una URL completa es así:</p>
     <pre style="background:#F4F6F9;padding:14px;border-radius:6px;font-family:monospace;font-size:.92rem;overflow-x:auto">
 <strong style="color:#378ADD">https://</strong><strong style="color:#1E8E3E">www.iesjdq.es</strong><strong style="color:#C44536">:443</strong><strong style="color:#A47B0C">/unidades/03-redes/</strong><strong style="color:#9966FF">?u=1#seccion-2</strong></pre>
-    <div class="huella-lista">
+    <ul class="huella-lista">
       <li><strong>https://</strong> protocolo (con cifrado)</li>
       <li><strong>www.iesjdq.es</strong> dominio (lo gestiona el DNS)</li>
       <li><strong>:443</strong> puerto (HTTPS por defecto). Suele omitirse.</li>
       <li><strong>/unidades/03-redes/</strong> ruta (carpeta del servidor)</li>
       <li><strong>?u=1</strong> parámetros opcionales</li>
       <li><strong>#seccion-2</strong> ancla a una parte concreta de la página</li>
-    </div>
+    </ul>
   </section>
 
 
@@ -345,7 +345,7 @@ table.tipo-tabla td,table.tipo-tabla th{overflow-wrap:anywhere}
     <h2>10. Cómo protegerte</h2>
     <p>No hay "protección perfecta". Lo que sí hay son <strong>capas</strong> que, sumadas, reducen mucho el riesgo:</p>
 
-    <div class="huella-lista">
+    <ul class="huella-lista">
       <li><strong>Actualizaciones al día</strong>: sistema operativo, navegador y apps. La mayoría de ataques usan agujeros ya parcheados.</li>
       <li><strong>Antivirus + cortafuegos</strong> (firewall): Windows ya trae Defender, que es bastante bueno. Activado y actualizado.</li>
       <li><strong>Copias de seguridad</strong>: una externa (disco USB) que no esté siempre enchufada. Es lo único que salva del ransomware.</li>
@@ -354,7 +354,7 @@ table.tipo-tabla td,table.tipo-tabla th{overflow-wrap:anywhere}
       <li><strong>HTTPS y candado</strong>: NUNCA escribas usuario/contraseña en una web sin HTTPS.</li>
       <li><strong>Wifis públicas con precaución</strong>: nunca hagas operaciones bancarias por wifi pública sin VPN.</li>
       <li><strong>Permisos de las apps</strong>: revisa qué permite (cámara, micro, ubicación) cada app y revoca los que no necesite.</li>
-    </div>
+    </ul>
 
     <h3>VPN: qué es y para qué sirve</h3>
     <p>Una <strong>VPN</strong> (Virtual Private Network) cifra todo tu tráfico y lo hace pasar por un servidor de tu elección. Útil para:</p>
@@ -415,7 +415,7 @@ table.tipo-tabla td,table.tipo-tabla th{overflow-wrap:anywhere}
 
     <h3>Derechos digitales (GDPR / RGPD)</h3>
     <p>La Unión Europea te garantiza por ley:</p>
-    <div class="huella-lista">
+    <ul class="huella-lista">
       <li><strong>Derecho de acceso</strong>: pedir a cualquier empresa qué datos tienen sobre ti.</li>
       <li><strong>Derecho de rectificación</strong>: corregir datos erróneos.</li>
       <li><strong>Derecho al olvido</strong>: pedir que borren tus datos.</li>
@@ -425,13 +425,13 @@ table.tipo-tabla td,table.tipo-tabla th{overflow-wrap:anywhere}
     <p>Las empresas tienen 30 días para responder. Si no lo hacen, denuncia ante la AEPD.</p>
 
     <h3>Buenas prácticas en redes</h3>
-    <div class="huella-lista">
+    <ul class="huella-lista">
       <li>Cuentas en <strong>privado</strong> por defecto, especialmente si tienes menos de 18.</li>
       <li>Revisa qué <strong>terceros pueden ver</strong> tu información (apps conectadas).</li>
       <li>No compartas tu <strong>ubicación en tiempo real</strong> con desconocidos.</li>
       <li>Cuida las <strong>fotos</strong>: dónde estás, con quién, qué se ve en el fondo.</li>
       <li><strong>Nunca</strong> envíes contenido íntimo, ni siquiera a personas de mucha confianza.</li>
-    </div>
+    </ul>
   </section>
 
 
@@ -441,13 +441,13 @@ table.tipo-tabla td,table.tipo-tabla th{overflow-wrap:anywhere}
     <h2>13. Big Data y huella digital</h2>
     <p>El <strong>Big Data</strong> es la gestión de cantidades enormes de datos para sacar conclusiones. Las grandes empresas (Google, Meta, Amazon, TikTok) acumulan miles de datos por usuario al día:</p>
 
-    <div class="huella-lista">
+    <ul class="huella-lista">
       <li>Búsquedas, clics, tiempo en cada vídeo o publicación.</li>
       <li>Ubicación, hora, dispositivo, sistema operativo.</li>
       <li>Compras, intereses, contactos.</li>
       <li>Patrón de sueño (a qué hora dejas de usar el móvil).</li>
       <li>Reacciones emocionales (qué te enfada, qué te alegra).</li>
-    </div>
+    </ul>
 
     <p>Con eso construyen <strong>perfiles</strong> precisos. Pueden predecir si vas a comprar un coche dentro de 3 meses, si tu estado de ánimo está bajo o si tu relación de pareja está en crisis. Algo así suena exagerado, pero está documentado.</p>
 
@@ -472,7 +472,7 @@ table.tipo-tabla td,table.tipo-tabla th{overflow-wrap:anywhere}
     </div>
 
     <h3>Ciudadanía digital responsable</h3>
-    <div class="huella-lista">
+    <ul class="huella-lista">
       <li><strong>Respeto</strong>: lo que no le dirías a alguien a la cara, no se lo escribes online.</li>
       <li><strong>Pensamiento crítico</strong>: verifica antes de compartir. No amplifiques bulos.</li>
       <li><strong>Privacidad ajena</strong>: no publiques fotos o vídeos de otras personas sin su consentimiento.</li>
