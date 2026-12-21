@@ -136,3 +136,17 @@ details.criterios .criterios-body{padding:14px 18px;border:1px solid var(--bd);b
 .uf.u1{--ico:#5B7FB0}.uf.u2{--ico:#CF8A4E}.uf.u3{--ico:#3D9A93}.uf.u4{--ico:#8572B3}.uf.u5{--ico:#C0625A}.uf.u6{--ico:#4F9A6E}
 @media(min-width:700px){.unidades-filas{grid-template-columns:1fr 1fr;gap:16px}.uf{padding:16px 18px;gap:15px;min-height:84px}.uf-ico{width:42px;height:42px;padding:10px;border-radius:10px}.uf-tit{font-size:1rem}.uf-desc{font-size:.8rem;margin-top:2px}}
 @media(min-width:1000px){.unidades-filas{grid-template-columns:1fr 1fr 1fr}}
+/* ── Índices de unidad: recursos en filas, como las listas de la portada de TECI II (dic-2026) ── */
+.bg.filas{display:flex;flex-direction:column;gap:6px}
+@media(min-width:900px){.bg.filas{display:grid;grid-template-columns:1fr 1fr;gap:8px 14px;align-items:stretch}}
+.bg.filas .bc{--fil:var(--principal);flex-direction:column;justify-content:center;gap:2px;padding:.6em 2.4em .6em .95em;border:1px solid #ECE8E0;border-left:3px solid var(--fil);border-radius:8px;background:#fff;box-shadow:none}
+.bg.filas .bc.tipo-tool{--fil:#1A6B3A}
+.bg.filas .bc.tipo-proyecto{--fil:#C0321E}
+.bg.filas .bc.tipo-pdf{--fil:var(--acento)}
+.bg.filas .bc::before{display:none}
+.bg.filas .bc::after{content:'\203A';position:absolute;right:.8em;top:50%;transform:translateY(-50%);color:var(--fil);opacity:.55;font-size:1.25rem;line-height:1}
+.bg.filas .bc:hover{transform:none;box-shadow:0 2px 8px rgba(16,41,74,.07);border-color:#DDD6C8;border-left-color:var(--fil)}
+.bg.filas .bc:focus-visible{outline:3px solid var(--principal2);outline-offset:2px}
+.bg.filas .bc .bi{display:none}
+.bg.filas .bc .bk{color:var(--fil);font-weight:600;font-size:.98rem}
+.bg.filas .bc .bn{font-size:.82rem;color:#5E6B7C;line-height:1.38}
