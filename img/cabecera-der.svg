@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" stroke-opacity=".26">
+<g transform="translate(2 38) scale(.69)">
+<!-- red de nodos -->
+<g transform="translate(40 40)"><circle cx="0" cy="40" r="7"/><circle cx="60" cy="0" r="7"/><circle cx="60" cy="80" r="7"/><circle cx="120" cy="40" r="7"/><path d="M6 36l48-32M6 44l48 32M66 4l48 32M66 76l48-32M60 7v66"/></g>
+<!-- wifi -->
+<g transform="translate(260 90)"><circle cy="20" r="3"/><path d="M-14 8a20 20 0 0 1 28 0M-26-4a37 37 0 0 1 52 0M-38-16a54 54 0 0 1 76 0"/></g>
+<!-- motor -->
+<g transform="translate(60 160)"><rect width="70" height="50" rx="8"/><path d="M70 20h30v10H70M18 50v10M52 50v10M14 14h42M14 25h42M14 36h42"/></g>
+<!-- red neuronal -->
+<g transform="translate(200 160)"><circle cx="0" cy="10" r="5"/><circle cx="0" cy="50" r="5"/><circle cx="50" cy="0" r="5"/><circle cx="50" cy="30" r="5"/><circle cx="50" cy="60" r="5"/><circle cx="100" cy="30" r="5"/><path d="M5 10l40-10M5 10l40 20M5 10l40 50M5 50l40-50M5 50l40-20M5 50l40 10M55 0l40 30M55 30h40M55 60l40-30"/></g>
+</g>
+</svg>
